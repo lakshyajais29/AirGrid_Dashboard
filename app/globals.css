@@ -1,26 +1,247 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-bg: #0D1117;
+  --color-surface: #161B22;
+  --color-surface2: #1C2128;
+  --color-border: #21262D;
+  --color-border2: #30363D;
+  --color-text: #E6EDF3;
+  --color-muted: #8B949E;
+  --color-dim: #484F58;
+  --color-accent: #1F6FEB;
+  --color-accent2: #388BFD;
+
+  --color-good: oklch(0.72 0.17 145);
+  --color-moderate: oklch(0.80 0.16 85);
+  --color-unhealthy: oklch(0.68 0.20 38);
+  --color-vunhealthy: oklch(0.58 0.22 22);
+  --color-hazardous: oklch(0.50 0.20 350);
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body,
+#__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0D1117;
+  color: #E6EDF3;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
+
+/* Fix Leaflet map container sizing */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Flex fill utility */
+.fill-parent {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Tabular numbers everywhere for data readout stability */
+.font-mono,
+[class*="font-mono"] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Strip all shadows globally */
+* { box-shadow: none !important; }
+
+/* Thin scrollbar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #30363D #161B22;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #161B22;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #30363D;
+  border-radius: 2px;
+}
+
+/* Panel header utility */
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-bottom: 1px solid #21262D;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #484F58;
+}
+
+/* Mono utility */
+.mono {
+  font-family: var(--font-jetbrains), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulse-ring {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes drone-move {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(4px, -4px);
+  }
+
+  50% {
+    transform: translate(8px, 0);
+  }
+
+  75% {
+    transform: translate(4px, 4px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.8s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-drone {
+  animation: drone-move 3s ease-in-out infinite;
+}
+
+.animate-blink {
+  animation: blink 1.2s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.22s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out both;
+}
+
+/* All AQI numbers everywhere use monospace */
+.aqi-number, .ward-aqi, .stat-value {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* AQI severity colors */
+:root {
+  --aqi-good:     #3FB950;
+  --aqi-moderate: #D29922;
+  --aqi-unhealthy:#E3622A;
+  --aqi-vbad:     #F85149;
+  --aqi-hazard:   #C678DD;
+
+  /* Source type colors */
+  --src-vehicles:    #E3622A;
+  --src-industrial:  #C678DD;
+  --src-construction:#D29922;
+  --src-dust:        #888780;
+  --src-stubble:     #3FB950;
+}
+
+/* Pulsing dot animation */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.4; transform: scale(0.8); }
+}
+.pulse { animation: pulse-dot 1.5s ease-in-out infinite; }
+
+/* Remove all drop-shadow filters from rings */
+.aqi-ring { filter: none !important; }
+
+/* Thin scrollbar — global */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-thumb { background: #30363d; border-radius: 2px; }

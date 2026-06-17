@@ -1,0 +1,616 @@
+{
+  "total_flights": 31,
+  "total_points": 7395,
+  "hotspot_count": 3,
+  "flights": [
+    {
+      "flight_id": 1,
+      "point_count": 30,
+      "avg_aqi": 491.6,
+      "peak_aqi": 500,
+      "min_aqi": 406,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 9351441313.210 (CO\u2082-class)",
+      "peak_millis": 500.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 2,
+      "point_count": 10,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 972570.234 (CO\u2082-class)",
+      "peak_millis": 500.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 3,
+      "point_count": 200,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 41376106.264 (CO\u2082-class)",
+      "peak_millis": 1683.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 4,
+      "point_count": 310,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 305888893.282 (CO\u2082-class)",
+      "peak_millis": 1686.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 5,
+      "point_count": 50,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 5216904526.050 (CO\u2082-class)",
+      "peak_millis": 1808.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 6,
+      "point_count": 60,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 9926827699.143 (CO\u2082-class)",
+      "peak_millis": 1698.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 7,
+      "point_count": 140,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 2133078795.409 (CO\u2082-class)",
+      "peak_millis": 1698.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 8,
+      "point_count": 1010,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 2583529597.092 (CO\u2082-class)",
+      "peak_millis": 64769.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 9,
+      "point_count": 1520,
+      "avg_aqi": 499.0,
+      "peak_aqi": 500,
+      "min_aqi": 0,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 4612407972.769 (CO\u2082-class)",
+      "peak_millis": 840.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 10,
+      "point_count": 60,
+      "avg_aqi": 489.8,
+      "peak_aqi": 500,
+      "min_aqi": 452,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 210770795.847 (CO\u2082-class)",
+      "peak_millis": 870.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 11,
+      "point_count": 90,
+      "avg_aqi": 442.9,
+      "peak_aqi": 500,
+      "min_aqi": 176,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": 0.0,
+      "peak_pollutant": "MQ135 peak 33781.943 (CO\u2082-class)",
+      "peak_millis": 4677.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": 0.0,
+        "lat_max": 0.0,
+        "lon_min": 0.0,
+        "lon_max": 0.0
+      }
+    },
+    {
+      "flight_id": 12,
+      "point_count": 160,
+      "avg_aqi": 497.8,
+      "peak_aqi": 500,
+      "min_aqi": 457,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": 211.47,
+      "peak_pollutant": "MQ135 peak 26354.514 (CO\u2082-class)",
+      "peak_millis": 4783.0,
+      "area_sqm": 27818799594910.9,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": 28.753156,
+        "lon_min": -1.0,
+        "lon_max": 77.498217
+      }
+    },
+    {
+      "flight_id": 13,
+      "point_count": 270,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 86444.818 (CO\u2082-class)",
+      "peak_millis": 5446.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 14,
+      "point_count": 90,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 50269.34 PPM CO",
+      "peak_millis": 5358.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 15,
+      "point_count": 310,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 121786.347 (CO\u2082-class)",
+      "peak_millis": 5478.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 16,
+      "point_count": 270,
+      "avg_aqi": 490.7,
+      "peak_aqi": 500,
+      "min_aqi": 0,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 1082587.12 PPM CO",
+      "peak_millis": 5475.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 17,
+      "point_count": 1030,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 201733.878 (CO\u2082-class)",
+      "peak_millis": 5359.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 18,
+      "point_count": 230,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 93510.556 (CO\u2082-class)",
+      "peak_millis": 5368.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 19,
+      "point_count": 290,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 93905.498 (CO\u2082-class)",
+      "peak_millis": 5337.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 20,
+      "point_count": 50,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 89933.383 (CO\u2082-class)",
+      "peak_millis": 5299.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 21,
+      "point_count": 20,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 39699.47 PPM CO",
+      "peak_millis": 5170.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 22,
+      "point_count": 170,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 26281717.064 (CO\u2082-class)",
+      "peak_millis": 5344.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 23,
+      "point_count": 210,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 48325.97 PPM CO",
+      "peak_millis": 5189.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 24,
+      "point_count": 230,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 8856402.327 (CO\u2082-class)",
+      "peak_millis": 4810.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 25,
+      "point_count": 120,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 87995.165 (CO\u2082-class)",
+      "peak_millis": 4846.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 26,
+      "point_count": 300,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 338232.93 PPM CO",
+      "peak_millis": 5072.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 27,
+      "point_count": 20,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 401698.29 PPM CO",
+      "peak_millis": 4976.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 28,
+      "point_count": 70,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 72567.043 (CO\u2082-class)",
+      "peak_millis": 4759.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 29,
+      "point_count": 20,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 398535.98 PPM CO",
+      "peak_millis": 4982.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 30,
+      "point_count": 40,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ135 peak 76021.237 (CO\u2082-class)",
+      "peak_millis": 4763.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    },
+    {
+      "flight_id": 31,
+      "point_count": 15,
+      "avg_aqi": 500.0,
+      "peak_aqi": 500,
+      "min_aqi": 500,
+      "mq135_baseline": 1289.25,
+      "mq9_baseline": 515.85,
+      "peak_alt_raw": -1.0,
+      "peak_pollutant": "MQ9 peak 79876.81 PPM CO",
+      "peak_millis": 4878.0,
+      "area_sqm": 0.0,
+      "bbox": {
+        "lat_min": -1.0,
+        "lat_max": -1.0,
+        "lon_min": -1.0,
+        "lon_max": -1.0
+      }
+    }
+  ],
+  "hotspots": [
+    {
+      "lat": -1.0,
+      "lon": -1.0,
+      "avg_aqi": 499.3,
+      "point_count": 7149
+    },
+    {
+      "lat": 0.0,
+      "lon": 0.0,
+      "avg_aqi": 465.9,
+      "point_count": 161
+    },
+    {
+      "lat": 28.753075,
+      "lon": 77.498201,
+      "avg_aqi": 500.0,
+      "point_count": 85
+    }
+  ]
+}
